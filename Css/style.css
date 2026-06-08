@@ -1,0 +1,92 @@
+body{
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.card{
+    background-color: white;
+    width: 400px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.card h2{
+    text-align: center;
+    color: #333;
+    margin-bottom: 10px;
+}
+.card h3{
+    text-align: center;
+    font-size:x-small;
+    color: #666;
+}
+
+.card p{
+    margin-bottom: 7px;
+    font-size: 13px;
+}
+
+input,textarea{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+.icon{
+    width: 60px;
+    height: 60px;
+    background-color: #2563eb;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 20px;
+}
+
+.icon i{
+    color: white;
+    font-size: 24px;
+}
+input:focus,
+textarea:focus{
+    border-color: #007bff;
+    outline: none;
+}
+
+button{
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #0056b3;
+}
+.input-group{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.input-group i{
+    color: #2563eb;
+    font-size: 18px;
+}
+
+.input-group input,
+.input-group textarea{
+    flex: 1;
+    margin-bottom: 0;
+}
